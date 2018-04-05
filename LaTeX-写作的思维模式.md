@@ -1,4 +1,6 @@
-LaTeX 的核心思想在于内容与格式的分离。 LaTeX 的创始者 Leslie Lamport 曾被问道人们在使用 LaTeX 时应停止犯的错误时，其回答如下：
+**LaTeX 的核心思想在于内容与格式的分离。 **
+
+LaTeX 的创始者 Leslie Lamport 曾被问道人们在使用 LaTeX 时应停止犯的错误时，其回答如下：
 
 1. “Worrying too much about formatting and not enough about content.”
 2. “Worrying too much about formatting and not enough about content.“
