@@ -6,3 +6,4 @@
 3. [横排图表](https://github.com/mohuangrui/ucasthesis/wiki/横排图表)
 4. [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/跨页长表)
 5. [文献样式](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F)
+6. [书脊制作](https://github.com/mohuangrui/ucasthesis/wiki/%E4%B9%A6%E8%84%8A%E5%88%B6%E4%BD%9C)
