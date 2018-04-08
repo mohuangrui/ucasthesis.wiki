@@ -1,9 +1,9 @@
 ### ucasthesis 和 LaTeX 知识小站：
 
 1. [LaTeX 写作的思维模式](https://github.com/mohuangrui/ucasthesis/wiki/LaTeX-%E5%86%99%E4%BD%9C%E7%9A%84%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%BC%8F)
-1. [更新指南](https://github.com/mohuangrui/ucasthesis/wiki/%E6%9B%B4%E6%96%B0%E6%8C%87%E5%8D%97)
-2. [编译指南](https://github.com/mohuangrui/ucasthesis/wiki/%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97)
-3. [横排图表](https://github.com/mohuangrui/ucasthesis/wiki/横排图表)
-4. [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/跨页长表)
-5. [文献样式](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F)
-6. [书脊制作](https://github.com/mohuangrui/ucasthesis/wiki/%E4%B9%A6%E8%84%8A%E5%88%B6%E4%BD%9C)
+2. [更新指南](https://github.com/mohuangrui/ucasthesis/wiki/%E6%9B%B4%E6%96%B0%E6%8C%87%E5%8D%97)
+3. [编译指南](https://github.com/mohuangrui/ucasthesis/wiki/%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97)
+4. [横排图表](https://github.com/mohuangrui/ucasthesis/wiki/横排图表)
+5. [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/跨页长表)
+6. [文献样式](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F)
+7. [书脊制作](https://github.com/mohuangrui/ucasthesis/wiki/%E4%B9%A6%E8%84%8A%E5%88%B6%E4%BD%9C)
