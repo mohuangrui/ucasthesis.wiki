@@ -7,3 +7,4 @@
 5. [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/跨页长表)
 6. [文献样式](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F)
 7. [书脊制作](https://github.com/mohuangrui/ucasthesis/wiki/%E4%B9%A6%E8%84%8A%E5%88%B6%E4%BD%9C)
+8. [字体配置](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)
