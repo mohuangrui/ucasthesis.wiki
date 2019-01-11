@@ -1,4 +1,4 @@
-### ucasthesis 和 LaTeX 知识小站：
+### ucasthesis 知识小站：
 
 1. [LaTeX 写作的思维模式](https://github.com/mohuangrui/ucasthesis/wiki/LaTeX-%E5%86%99%E4%BD%9C%E7%9A%84%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%BC%8F)
 2. [更新指南](https://github.com/mohuangrui/ucasthesis/wiki/%E6%9B%B4%E6%96%B0%E6%8C%87%E5%8D%97)
