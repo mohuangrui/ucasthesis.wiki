@@ -4,6 +4,7 @@
 * [更新指南](https://github.com/mohuangrui/ucasthesis/wiki/%E6%9B%B4%E6%96%B0%E6%8C%87%E5%8D%97)
 * [编译指南](https://github.com/mohuangrui/ucasthesis/wiki/%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97)
 * [横排图表](https://github.com/mohuangrui/ucasthesis/wiki/横排图表)
+* [子图子表](https://github.com/mohuangrui/ucasthesis/wiki/子图子表)
 * [跨页长图](https://github.com/mohuangrui/ucasthesis/wiki/跨页长图)
 * [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/跨页长表)
 * [文献样式](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F)
