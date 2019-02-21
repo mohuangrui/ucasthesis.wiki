@@ -6,9 +6,9 @@ LaTeX 的创始者 Leslie Lamport 曾被问道人们在使用 LaTeX 时应停止
 2. “Worrying too much about formatting and not enough about content.“
 3. ”Worrying too much about formatting and not enough about content.”
 
-这个回答也同样适用于 ucasthesis 许多使用者。 论文写作最重要的是通过规范的学术写作表达自己的研究思想和成果，而不是纠结于当前 ucasthesis 所采用的基于国科大学位论文和国标的规范与你所认为的规范有某些样子上的差异。 
+这个回答也同样适用于 ucasthesis 许多使用者。 论文写作最重要的是通过规范的学术写作表达自己的研究思想和成果，而不是纠结于某些格式及样子上的差异。 
 
-根据个人经历，当我花费过多的时间关注和修葺论文的格式而非内容时，往往是想逃避论文的写作而表现出的拖延症状。在此，与大家共省。
+根据个人经历，当花费过多的时间关注和修葺论文的格式而非内容时，往往是想逃避论文的写作而表现出的拖延症状。在此，与大家共省。
 
 请记住：
 
