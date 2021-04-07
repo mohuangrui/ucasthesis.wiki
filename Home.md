@@ -48,8 +48,8 @@
 ### * [跨页长图](https://github.com/mohuangrui/ucasthesis/wiki/跨页长图)
 
 ### * [跨页长表](https://github.com/mohuangrui/ucasthesis/wiki/跨页长表)
-* [方法一：使用 \ContinuedFloat ](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8#%E6%96%B9%E6%B3%95%E4%B8%80%E4%BD%BF%E7%94%A8-continuedfloat)
-* [方法二：使用 longtable 宏包](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8#%E6%96%B9%E6%B3%95%E4%BA%8C%E4%BD%BF%E7%94%A8-longtable-%E5%AE%8F%E5%8C%85)
+* [使用 \ContinuedFloat ](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8#%E6%96%B9%E6%B3%95%E4%B8%80%E4%BD%BF%E7%94%A8-continuedfloat)
+* [使用 longtable 宏包](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8#%E6%96%B9%E6%B3%95%E4%BA%8C%E4%BD%BF%E7%94%A8-longtable-%E5%AE%8F%E5%8C%85)
 * [双语标题的另一种实现方法](https://github.com/mohuangrui/ucasthesis/wiki/%E8%B7%A8%E9%A1%B5%E9%95%BF%E8%A1%A8#%E5%8F%8C%E8%AF%AD%E6%A0%87%E9%A2%98%E7%9A%84%E5%8F%A6%E4%B8%80%E7%A7%8D%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%B3%95)
 
 ### * [文献样式](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F)
@@ -61,7 +61,7 @@
 * [显示所有参考文献（包括未引用文献）](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#%E6%98%BE%E7%A4%BA%E6%89%80%E6%9C%89%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E5%8C%85%E6%8B%AC%E6%9C%AA%E5%BC%95%E7%94%A8%E6%96%87%E7%8C%AE)
 * [图表标题中的文献编号总排在前列](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#%E5%9B%BE%E8%A1%A8%E6%A0%87%E9%A2%98%E4%B8%AD%E7%9A%84%E6%96%87%E7%8C%AE%E7%BC%96%E5%8F%B7%E6%80%BB%E6%8E%92%E5%9C%A8%E5%89%8D%E5%88%97)
 * [{} 符号](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#-%E7%AC%A6%E5%8F%B7)
-* [将英文引用中的 “和”、“等” 改为 "and"、"et alhttps://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#%E5%B0%86%E8%8B%B1%E6%96%87%E5%BC%95%E7%94%A8%E4%B8%AD%E7%9A%84-%E5%92%8C%E7%AD%89-%E6%94%B9%E4%B8%BA-andet-al
+* [将英文引用中的 “和”、“等” 改为 "and"、"et al."](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#%E5%B0%86%E8%8B%B1%E6%96%87%E5%BC%95%E7%94%A8%E4%B8%AD%E7%9A%84-%E5%92%8C%E7%AD%89-%E6%94%B9%E4%B8%BA-andet-al)
 * [修改参考文献列表的默认排版行为](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#%E4%BF%AE%E6%94%B9%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E5%88%97%E8%A1%A8%E7%9A%84%E9%BB%98%E8%AE%A4%E6%8E%92%E7%89%88%E8%A1%8C%E4%B8%BA)
 * [超链接参考文献到文档引用页（不建议启用）](https://github.com/mohuangrui/ucasthesis/wiki/%E6%96%87%E7%8C%AE%E6%A0%B7%E5%BC%8F#%E8%B6%85%E9%93%BE%E6%8E%A5%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E5%88%B0%E6%96%87%E6%A1%A3%E5%BC%95%E7%94%A8%E9%A1%B5%E4%B8%8D%E5%BB%BA%E8%AE%AE%E5%90%AF%E7%94%A8)
 
