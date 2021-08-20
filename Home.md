@@ -4,6 +4,7 @@
 * [如何有效地问问题？](https://github.com/mohuangrui/ucasthesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E5%A6%82%E4%BD%95%E6%9C%89%E6%95%88%E5%9C%B0%E9%97%AE%E9%97%AE%E9%A2%98)
 * [图中文本渲染错误出现异常加粗](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE#%E5%9B%BE%E4%B8%AD%E6%96%87%E6%9C%AC%E6%B8%B2%E6%9F%93%E9%94%99%E8%AF%AF%E5%87%BA%E7%8E%B0%E5%BC%82%E5%B8%B8%E5%8A%A0%E7%B2%97)
 * [符号列表中，术语过长换行时文字缩进不对齐](https://github.com/mohuangrui/ucasthesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E7%AC%A6%E5%8F%B7%E5%88%97%E8%A1%A8%E4%B8%AD%E6%9C%AF%E8%AF%AD%E8%BF%87%E9%95%BF%E6%8D%A2%E8%A1%8C%E6%97%B6%E6%96%87%E5%AD%97%E7%BC%A9%E8%BF%9B%E4%B8%8D%E5%AF%B9%E9%BD%90-1)
+* [英文摘要页的页眉换成英文标题](https://github.com/mohuangrui/ucasthesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E8%8B%B1%E6%96%87%E6%91%98%E8%A6%81%E9%A1%B5%E7%9A%84%E9%A1%B5%E7%9C%89%E6%8D%A2%E6%88%90%E8%8B%B1%E6%96%87%E6%A0%87%E9%A2%98)
 * [致谢放在摘要前面且移除页码](https://github.com/mohuangrui/ucasthesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E8%87%B4%E8%B0%A2%E6%94%BE%E5%9C%A8%E6%91%98%E8%A6%81%E5%89%8D%E9%9D%A2%E4%B8%94%E7%A7%BB%E9%99%A4%E9%A1%B5%E7%A0%81)
 * [章节标题中的数学符号导致报错？](https://github.com/mohuangrui/ucasthesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E7%AB%A0%E8%8A%82%E6%A0%87%E9%A2%98%E4%B8%AD%E7%9A%84%E6%95%B0%E5%AD%A6%E7%AC%A6%E5%8F%B7%E5%AF%BC%E8%87%B4%E6%8A%A5%E9%94%99)
 * [为何会生成一些空白页？](https://github.com/mohuangrui/ucasthesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E4%B8%BA%E4%BD%95%E4%BC%9A%E7%94%9F%E6%88%90%E4%B8%80%E4%BA%9B%E7%A9%BA%E7%99%BD%E9%A1%B5)
