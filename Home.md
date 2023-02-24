@@ -73,6 +73,7 @@
 
 ### * [字体配置](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)
 * [手动配置字体](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE#%E6%89%8B%E5%8A%A8%E9%85%8D%E7%BD%AE%E5%AD%97%E4%BD%93)
+* [数学公式字体的设定](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE#%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F%E5%AD%97%E4%BD%93%E7%9A%84%E8%AE%BE%E5%AE%9A)
 * [Windows 系统编译得到的 PDF 无法拷贝文本](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE#windows-%E7%B3%BB%E7%BB%9F%E7%BC%96%E8%AF%91%E5%BE%97%E5%88%B0%E7%9A%84-pdf-%E6%97%A0%E6%B3%95%E6%8B%B7%E8%B4%9D%E6%96%87%E6%9C%AC)
 * [Linux/Overleaf 系统的字体配置](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE#linuxoverleaf-%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)
 * [Adobe 字体下载地址](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE#adobe-%E5%AD%97%E4%BD%93%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80)
